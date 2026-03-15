@@ -17,7 +17,7 @@ while True:
             file.write(f"\n{d}, {b}, {c}, {m}, {p}")
             
     elif a == 3:
-        h = int(input("old id?: "))
+        h = input("old id?: ")
 
         u = input("new first name?: ")
         
@@ -34,7 +34,7 @@ while True:
             print(line)
             id, first_name, last_name, email, phone_number  = line.strip().split(",")
             if id == h:
-                updated_info.append(f"{h},{u},{f},{x},{j}")
+                updated_info.append(f"{h},{u},{f},{x},{j}\n")
             else:
                 updated_info.append(line)
         with open("data@.txt","w") as file:
